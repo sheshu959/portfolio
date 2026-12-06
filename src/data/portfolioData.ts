@@ -93,8 +93,8 @@ export const projects: Project[] = [
       "MySQL"
     ],
     image: "/assets/secondserve.png",
-    live: "https://secon-serve-connect.lovable.app",
-    github: "https://github.com/sheshu959",
+    live: "https://secondserve-6z3jlvrbj-sheshu959s-projects.vercel.app/",
+    github: "https://github.com/sheshu959/secondserve",
     recognition: "Recognized during Parul University evaluations as a production-grade AI-integrated platform."
   },
   {
