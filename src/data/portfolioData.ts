@@ -150,7 +150,7 @@ export const projects: Project[] = [
 export const skillCategories: SkillCategory[] = [
   {
     category: "Programming Languages",
-    skills: ["Java", "python"]
+    skills: ["SQL", "python"]
   },
   {
     category: "Web development",
@@ -166,7 +166,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     category: "Concepts",
-    skills: ["Data Structures", "Oops"]
+    skills: ["Data visualization","Data Manipulation","Data Handling","Data extraction","Data cleaning","Data Analysis"]
   },
   {
     category: "Designing Tools",
